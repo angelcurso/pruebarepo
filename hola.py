@@ -1,1 +1,2 @@
-print("hola mundo", "Bienvenido" + " a la UNSIJ")
+print("hola mundo", "Bienvenido" + " python a la UNSIJ")
+print("CECyTE, BIENVENIDOS")
